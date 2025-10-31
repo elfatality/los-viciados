@@ -1,0 +1,131 @@
+/* === Fuente principal === */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* === Estilos generales === */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* === Contenedor general === */
+.contenedor {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 700px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: aparecer 1s ease forwards;
+}
+
+/* Animación de entrada */
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Título principal === */
+h1 {
+  text-align: center;
+  color: #ff4d6d;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+/* === Bloque (imagen + texto) === */
+.bloque {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* === Imagen === */
+.bloque img {
+  width: 150px;
+  border-radius: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto hover */
+.bloque img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* === Texto === */
+.texto h2 {
+  margin: 0;
+  color: #c9184a;
+  font-size: 1.3rem;
+}
+
+.texto p {
+  margin: 0.5rem 0 0;
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* === Botón inferior === */
+.boton {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background-color: #ff4d6d;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+  margin-top: 2rem;
+  font-weight: 500;
+}
+
+.boton:hover {
+  background-color: #c9184a;
+}
+
+/* === Efecto de clic === */
+@keyframes clic {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.clickeada {
+  animation: clic 0.3s ease;
+  box-shadow: 0 5px 20px rgba(255, 77, 109, 0.6);
+}
+
+/* === Responsividad (para celulares) === */
+@media (max-width: 600px) {
+  .bloque {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .bloque img {
+    width: 120px;
+  }
+
+  .texto h2 {
+    font-size: 1.1rem;
+  }
+
+  .texto p {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Una de las bandidas</title>
+  <link rel="shortcut icon" href="../img/icono.png" type="image/x-icon">
+  <link rel="stylesheet" href="../estilos/hector.css">
+</head>
+<body>
+  <div class="contenedor">
+    <h1 class="titulo">
+  las locas
+  <img src="https://media.giphy.com/media/26tPplGWjN0xLybiU/giphy.gif"
+       alt="Perrito animado" class="icono">
+</h1>
+
+
+    <div class="bloque">
+  <img id="img1" src="../img/cheche.jpeg" alt="Perrita 1">
+  <div class="texto">
+    <h2>cuerpo de perro</h2>
+    <p id="info1">Haz clic en la imagen para ver más...</p>
+  </div>
+</div>
+
+<div class="bloque">
+  <img id="img2" src="../img/jordis.jpeg" alt="Perrita 2">
+  <div class="texto">
+    <h2>jordis la golosa</h2>
+    <p id="info2">Haz clic en la imagen para ver más...</p>
+  </div>
+</div>
+
+    <a href="../index.html" class="boton">Inicio</a>
+  </div>
+  <script>
+  // Seleccionamos las imágenes y los párrafos
+  const img1 = document.getElementById("img1");
+  const info1 = document.getElementById("info1");
+  const img2 = document.getElementById("img2");
+  const info2 = document.getElementById("info2");
+
+  // Cuando se hace clic en la primera imagen
+  img1.addEventListener("click", () => {
+    info1.textContent = "el del brocal en la rodilla💨tambien es cachon";
+  });
+
+  // Cuando se hace clic en la segunda imagen
+  img2.addEventListener("click", () => {
+    info2.textContent = "🎀alias la petri🎀";
+  });
+</script>
+
+</body>
+
+</html>
